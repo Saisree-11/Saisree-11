@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full-Stack Web Development Projects (Flask, Django), AI Projects, Data Science Projects  <br>🤝 I’m looking to collaborate on AI/ML and Web Development projects<br>🌱 I’m currently learning Machine Learning, Data Science, DSA, Cloud (AWS)<br>💬 Ask me about Python, REST APIs, NLP, and Frontend Development  <br>⚡ Fun fact: I love turning real-world problems into smart tech solutions 🚀
+🔭 I’m currently working on Full-Stack Web Development Projects (Flask, Django), AI Projects, Data Science Projects, Data Engineering Projects  <br>🤝 I’m looking to collaborate on Data Engineering, AI/ML and Web Development projects<br>🌱 I’m currently learning Machine Learning, Data Science, DSA, Cloud (AWS)<br>💬 Ask me about Python, SQL, Data Engineering  <br>⚡ Fun fact: I love turning real-world problems into smart tech solutions 🚀
 
 
 ## 🌐 Socials:
